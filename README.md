@@ -1,5 +1,6 @@
 ![Web Developer](https://cdn-images.zety.com/pages/web_developer_cover_letter_example_1.jpg)
 <img align="right" src="https://github.com/shahidul-islam-shanto">
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=shahidul-islam-shanto.shahidul-islam-shanto">
 
 ## Hi there 👋, I'm Shahidul Islam Shanto
 
